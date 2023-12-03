@@ -13,6 +13,7 @@ Este projeto acarretará diversos benefícios, a saber:
 ## Stakeholders
 
 Os stakeholders são:
+
 * Alunos do Ensino Superior
 * Proprietários de alojamentos
 * Técnicos de manutenção
