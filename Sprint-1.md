@@ -20,7 +20,7 @@ Os stakeholders são:
 
 ## Diagrama de Contexto
 
-[Diagrama em Falta]
+![Diagrama de Contexto](https://github.com/danielalexis/repo_26432/assets/23124576/00e0f27b-b2a2-484d-b20b-603f30cc6dc3)
 
 ## Componentes
 
