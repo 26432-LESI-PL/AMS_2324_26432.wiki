@@ -1,7 +1,8 @@
 # Modelo de Casos de Uso
 
 ## Diagrama de caso de uso de requisição de alojamento e serviços (UC1)
-[Diagrama UC1 em falta]
+![Diagrama UC1](https://github.com/danielalexis/repo_26432/assets/23124576/462cfe79-f271-4824-b876-152096b393bb)
+
 
 Descrição de cada caso de uso:
 * UC1.1: Autenticação - Para aceder a qualquer recurso no website/app, é necessário ter uma conta e fazer o login.
@@ -12,7 +13,9 @@ Descrição de cada caso de uso:
 * UC1.6: Consultar a requisição - Permite ao aluno consultar os detalhes da sua requisição existente.
 
 ## Diagrama de caso de uso de gestão de requisições (UC2)
-[Diagrama UC2 em falta]
+![Diagrama UC2](https://github.com/danielalexis/repo_26432/assets/23124576/1b578baa-9b48-41ab-9590-98fe4f087342)
+
+
 
 Descrição de cada caso de uso:
 * UC2.1: Autenticação - Para aceder a qualquer recurso no website/app, é necessário ter uma conta e fazer o login.
@@ -23,7 +26,8 @@ Descrição de cada caso de uso:
 * UC2.6: Receber Pagamento - O proprietário recebe o pagamento efetuado pelo aluno.
 
 ## Diagrama de caso de uso de manutenção e gestão dos serviços de excelência (UC3)
-[Diagrama UC3 em falta]
+![Diagrama UC3](https://github.com/danielalexis/repo_26432/assets/23124576/373aa4d9-5221-44ef-90f8-5d4faa6840df)
+
 
 Descrição de cada caso de uso:
 * UC3.1: Autenticação - Para aceder a qualquer recurso no website/app, é necessário ter uma conta e fazer o login.
