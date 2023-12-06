@@ -29,7 +29,7 @@ Descrição de cada caso de uso:
 * UC3.1: Autenticação - Para aceder a qualquer recurso no website/app, é necessário ter uma conta e fazer o login.
 * UC3.2: Receber Solicitações de Manutenção - Permite ao técnico receber e gerenciar as solicitações de manutenção dos alunos ou do proprietário.
 * UC3.3: Atender Solicitações de Manutenção - Permite ao técnico ver detalhes das solicitações de manutenção.
-* UC3.4: Registrar Atividades de Manutenção - Permite ao técnico registar todas as atividades de manutenção realizadas, incluindo o que foi feito e que materiais foram utilizados.
+* UC3.4: Registar Atividades de Manutenção - Permite ao técnico registar todas as atividades de manutenção realizadas, incluindo o que foi feito e que materiais foram utilizados.
 * UC3.5: Receber Solicitações de Serviços de Excelência - Permite ao técnico receber e gerenciar as solicitações de serviços de excelência dos alunos.
 * UC3.6: Programar e Executar Serviços de Excelência - Permite ao técnico programar e executar os serviços de excelência solicitados.
 * UC3.7: Receber Pagamento - O técnico recebe o pagamento efetuado pelo aluno.
