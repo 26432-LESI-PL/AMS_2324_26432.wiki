@@ -16,13 +16,13 @@ O processo é concluído quando o aluno é devidamente registado, acomodado e te
 
 ## Diagrama BPMN
 
-[falta o diagrama aqui]
+![Diagrama BPMN](https://github.com/danielalexis/repo_26432/assets/23124576/008b1612-a8c9-4597-83ec-a5ec593ed197)
 
 ***
 
 
 ## Diagrama de classes UML
-[falta o diagrama aqui]
+![Diagrama Classes - Sprint 2](https://github.com/danielalexis/repo_26432/assets/23124576/76dbec5c-c991-408c-b01b-57e43f5a9b4c)
 
 ## Definições de conceitos, termos e entidades
 
@@ -36,8 +36,8 @@ O processo é concluído quando o aluno é devidamente registado, acomodado e te
 
 * **Alojamento**: Local onde o aluno irá morar;
 
-* **Serviço**: Regalias extras realizadas pelo técnico de manuntenção, conforme pedido pelo aluno;
+* **Serviço**: Regalias extras realizadas pelo técnico de manutenção, conforme pedido pelo aluno;
 
-* **Técnico**: Trabalhador que gere e executa os serviços.
+* **Técnico de manutenção**: Trabalhador que gere e executa os serviços.
 
 
