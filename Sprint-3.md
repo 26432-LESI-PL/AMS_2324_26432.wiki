@@ -11,12 +11,12 @@ Descrição de cada caso de uso:
 * UC1.5: Realizar Pagamento - Permite ao aluno paguar pelas requisições e pedidos de manutenção realizados.
 * UC1.6: Consultar a requisição - Permite ao aluno consultar os detalhes da sua requisição existente.
 
-## Diagrama de caso de uso de gestão de reservas (UC2)
+## Diagrama de caso de uso de gestão de requisições (UC2)
 [Diagrama UC2 em falta]
 
 Descrição de cada caso de uso:
 * UC2.1: Autenticação - Para aceder a qualquer recurso no website/app, é necessário ter uma conta e fazer o login.
-* UC2.2: Analisar Reservas - Permite ao proprietário analisar asrequisições antes de tomar ações.
+* UC2.2: Analisar requisições - Permite ao proprietário analisar asrequisições antes de tomar ações.
 * UC2.3: Verificar Disponibilidade - Permite ao proprietário verificar a disponibilidade de quartos.
 * UC2.4: Gerenciar Check-in - Permite ao proprietário registar o check-in de alunos na residência.
 * UC2.5: Gerenciar Check-out - Permite ao proprietário registar o check-out de alunos na residência.
