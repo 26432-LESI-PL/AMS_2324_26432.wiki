@@ -3,13 +3,13 @@
 ## Arquitetura Técnica
 A arquitetura técnica do sistema proposto é composta pelos seguintes componentes:
 
-Servidor: Ubuntu, configuração fácil.
-SGBD: PostgreSQL, uma base de dados relacional open source conhecido por sua eficiência e alta customização.
-API backend: Golang, uma linguagem de programação compilada rápida, eficiente e de alta performance.
-Servidor web/proxy: nGinx, um servidor web e proxy HTTP de alto desempenho e fácil configuração.
-Frontend website: Angular, um framework JavaScript de código aberto para desenvolvimento de aplicações web.
-Aplicação: Kotlin Multiplatform, um framework que permite a criação de aplicações para Android e iOS usando o mesmo código, com performance nativa.
-Monitorização de Uptime: Uptime Kuma, gratuito, sem restrições e com alta costumização.
+Servidor: Ubuntu, configuração fácil.  
+SGBD: PostgreSQL, uma base de dados relacional open source conhecido por sua eficiência e alta customização.  
+API backend: Golang, uma linguagem de programação compilada rápida, eficiente e de alta performance.  
+Servidor web/proxy: nGinx, um servidor web e proxy HTTP de alto desempenho e fácil configuração.  
+Frontend website: Angular, um framework JavaScript de código aberto para desenvolvimento de aplicações web.  
+Aplicação: Kotlin Multiplatform, um framework que permite a criação de aplicações para Android e iOS usando o mesmo código, com performance nativa. 
+Monitorização de Uptime: Uptime Kuma, gratuito, sem restrições e com alta costumização.  
 
 ## Gráfico da Arquitetura
 
