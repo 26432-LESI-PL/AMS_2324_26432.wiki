@@ -13,7 +13,7 @@ Monitorização de Uptime: Uptime Kuma, gratuito, sem restrições e com alta co
 
 ## Gráfico da Arquitetura
 
-[Adicionar Gráfico aqui]
+![Arquitetura](https://github.com/danielalexis/repo_26432/assets/23124576/da65378e-f0c7-4a82-ba0d-267989651afe)
 
 
 ## Casos de Uso
@@ -61,4 +61,4 @@ Em baixo estão representados os casos de uso deste projeto. Estes estão organi
 O roadmap está disponível no [repositorio](https://github.com/danielalexis) na aba "Projects" onde poderá selecionar o [projeto](https://github.com/users/danielalexis/projects/4) e em seguida a vista ["Roadmap"](https://github.com/users/danielalexis/projects/4/views/3).
 
 ## Diagrama de Classes
-[Adicionar Diagrama de classes]
+![Diagrama de Classe 1](https://github.com/danielalexis/repo_26432/assets/23124576/c1b300dd-4cb2-4764-a89f-93818b198441)
