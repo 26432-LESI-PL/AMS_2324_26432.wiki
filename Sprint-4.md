@@ -8,17 +8,17 @@ SGBD: PostgreSQL, uma base de dados relacional open source conhecido por sua efi
 API backend: Golang, uma linguagem de programação compilada rápida, eficiente e de alta performance.  
 Servidor web/proxy: nGinx, um servidor web e proxy HTTP de alto desempenho e fácil configuração.  
 Frontend website: Angular, um framework JavaScript de código aberto para desenvolvimento de aplicações web.  
-Aplicação: Kotlin Multiplatform, um framework que permite a criação de aplicações para Android e iOS usando o mesmo código, com performance nativa. 
+Aplicação: Kotlin Multiplatform, um framework que permite a criação de aplicações para Android e iOS usando o mesmo código, com performance nativa.  
 Monitorização de Uptime: Uptime Kuma, gratuito, sem restrições e com alta costumização.  
 
-## Gráfico da Arquitetura
+## Diagrama da Arquitetura Técnica
 
 ![Arquitetura](https://github.com/danielalexis/repo_26432/assets/23124576/da65378e-f0c7-4a82-ba0d-267989651afe)
 
 
 ## Casos de Uso
 
-Em baixo estão representados os casos de uso deste projeto. Estes estão organizados por MoSCoW, o qual server para ordenar níveis de prioridade quando toca às funcionalidades do projeto. Estes casos de uso servem de forma a ajudar o desenvolvimento do projeto, pois informam os funcionarios sobre as funcionalidades esperadas e quão importantes cada uma delas é para o funcionamento do software. A partir disto, é possível atribuir mais tempo para as de maior prioridade, enquanto as de mais baixa prioridade podem nem sequer se tornar do projeto no caso da ocorrência de algum imprevisto.
+Seguidamente representam-se os casos de uso deste projeto, organizados sob classificação MoSCoW que atribui prioridade às funcionalidades a desenvolver. Estes casos de uso descrevem as atividades dos atores no sistema, tendo em vista o desenvolvimento do projeto, selecionando as funcionalidades mais importantes para o desenvolvimento imediato. Assim, é possível atribuir mais tempo para as de maior prioridade, enquanto as de mais baixa prioridade podem nem sequer ser implementadas, no caso da ocorrência de algum imprevisto.
 
 ### Casos de Uso do Cliente
 
