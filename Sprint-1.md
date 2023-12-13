@@ -1,6 +1,6 @@
 ## Descrição do Projeto
 
-Anualmente, muitos estudantes enfrentam desafios ao procurar alojamento próximo às suas universidades, seja devido a restrições financeiras ou à escassez de opções de alojamento. A proposta consiste em criar um website e uma aplicação móvel que permita aos alunos preencher questionários para fazer a sua candidatura a uma residência, requisitar a sua saída, apresentar incidências e pedidos de manutenção, entre outros.
+Anualmente muitos estudantes enfrentam desafios ao procurar alojamento próximo às suas universidades, seja devido a restrições financeiras ou à escassez de opções de alojamento. A proposta consiste em criar um website e uma aplicação móvel que permita aos alunos preencher questionários para fazer a sua candidatura a uma residência, requisitar a sua saída, apresentar incidências e pedidos de manutenção, entre outros.
 
 ## Objetivos e Benefícios do Projeto
 
