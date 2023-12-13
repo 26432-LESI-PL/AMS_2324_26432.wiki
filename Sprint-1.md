@@ -4,11 +4,11 @@ Anualmente muitos estudantes enfrentam desafios ao procurar alojamento próximo 
 
 ## Objetivos e Benefícios do Projeto
 
-Este projeto acarretará diversos benefícios, a saber:
+Este projeto acarretará diversos benefícios:
 
-* Simplificação e eficácia no processo de alojamento para os estudantes;
+* Simplificação e eficácia no processo de alojamento para os alunos;
 * Facilitação da gestão operacional da residência;
-* Disponibilização de alojamentos acessíveis e de qualidade para os estudantes.
+* Disponibilização de alojamentos acessíveis e de qualidade para os alunos.
 
 ## Stakeholders
 
