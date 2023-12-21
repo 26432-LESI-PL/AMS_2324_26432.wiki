@@ -90,4 +90,4 @@ Poderá também ver o projeto no [Figma](https://www.figma.com/file/jPWzlnZ9dLJM
 ![imagem](https://github.com/danielalexis/repo_26432/assets/23124576/f1a6474c-ba42-42f9-90e5-d4ed67837b33)
 
 # Diagrama de Estado: UC1.2 - Fazer Requisição
-
+![Diagrama de Estados UC1 2](https://github.com/danielalexis/repo_26432/assets/23124576/71c2b871-07eb-481d-8385-4e5744da2121)
