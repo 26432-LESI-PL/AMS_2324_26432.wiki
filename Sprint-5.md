@@ -75,6 +75,7 @@ Nesta sprint foram efetuados os seguintes UC's:
 
 
 # Mockup Interface
+Poderá também ver o projeto no [Figma](https://www.figma.com/file/jPWzlnZ9dLJM2MDfB79bza/AMS?type=design&node-id=0%3A1&mode=design&t=9LYqWud6zS8CPe33-1)
 
 ## Mockup para UC1.1/UC2.1/UC3.1
 ![imagem](https://github.com/danielalexis/repo_26432/assets/23124576/8c9e8a54-9bce-4413-9697-f4e29996d578)
