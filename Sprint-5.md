@@ -14,8 +14,11 @@ Nesta sprint foram efetuados os seguintes UC's:
 ### User Stories de Caso de Uso 1.1
 - US 1.1.1: Como Aluno, Eu quero autenticar-me no sistema, Para que eu possa aceder ao sistema.
 
-### Critérios para aceitação do Caso de Uso 1.1
-- test criteria aqui
+### Critérios para Aceitação do Caso de Uso 1.1
+- O sistema deve fornecer uma interface de login para o aluno inserir suas credenciais.
+- Após inserir as credenciais, o sistema deve autenticar o aluno e conceder acesso ao sistema.
+- Se as credenciais fornecidas forem inválidas, o sistema deve informar ao aluno sobre a falha na autenticação.
+- Após a autenticação, o aluno deve ter acesso às funcionalidades específicas destinadas aos alunos.
 
 
 ## UC1.2 - Fazer Requisição
