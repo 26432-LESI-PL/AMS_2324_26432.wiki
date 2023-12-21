@@ -77,16 +77,16 @@ Nesta sprint foram efetuados os seguintes UC's:
 # Mockup Interface
 
 ## Mockup para UC1.1/UC2.1/UC3.1
-imagem aqui
+![imagem](https://github.com/danielalexis/repo_26432/assets/23124576/8c9e8a54-9bce-4413-9697-f4e29996d578)
 
 ## Mockup para UC1.2
-imagem aqui
+![imagem](https://github.com/danielalexis/repo_26432/assets/23124576/5d2d1268-56ee-419e-9e12-117924f199c0)
 
 ## Mockup para UC1.6
-imagem aqui
+![imagem](https://github.com/danielalexis/repo_26432/assets/23124576/edbfbdd8-f61a-44cc-81e4-7cf76f9bcf77)
 
 ## Mockup para UC3.2
-imagem aqui
+![imagem](https://github.com/danielalexis/repo_26432/assets/23124576/f1a6474c-ba42-42f9-90e5-d4ed67837b33)
 
 # Diagrama de Estado: UC1.2 - Fazer Requisição
 
