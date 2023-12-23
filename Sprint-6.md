@@ -76,23 +76,29 @@ Nesta sprint foram efetuados os seguintes UC's:
 # Mockup Interface
 
 ## Mockup para UC1.3
-imagem aqui
+![imagem](https://github.com/danielalexis/repo_26432/assets/23124576/6b5cf553-b054-4c6b-a0b5-1ed9b8f47e1a)
+
 
 ## Mockup para UC1.4
-imagem aqui
+![imagem](https://github.com/danielalexis/repo_26432/assets/23124576/6b5cf553-b054-4c6b-a0b5-1ed9b8f47e1a)  
+![imagem](https://github.com/danielalexis/repo_26432/assets/23124576/5a55be34-9f92-42de-b05e-0f947dd76287)
+
 
 ## Mockup para UC2.2
-imagem aqui
+![imagem](https://github.com/danielalexis/repo_26432/assets/23124576/c13bffd4-80ae-4e15-81ca-b9d7919459ce)
+
 
 ## Mockup para UC2.3
-imagem aqui
+![imagem](https://github.com/danielalexis/repo_26432/assets/23124576/6d969bae-d76a-4472-b5f3-5e904f94dcd5)
+
 
 ## Mockup para UC3.3
-imagem aqui
+![imagem](https://github.com/danielalexis/repo_26432/assets/23124576/993f210f-c8c2-4c84-ac57-48f5abc57428)
 
 ## Mockup para UC3.4
-imagem aqui
+![imagem](https://github.com/danielalexis/repo_26432/assets/23124576/5eb9a469-a88f-449a-acf7-849d1119cc6e)
 
 
 # Diagrama de sequênica: UC3.4
+![Diagrama Sequencia UC3 4](https://github.com/danielalexis/repo_26432/assets/23124576/af6c7298-a25b-4eea-94fe-bbd846c94761)
 
