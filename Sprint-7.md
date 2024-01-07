@@ -89,3 +89,5 @@ Poderá consultar o mockup no figma através do seguinte [link](https://www.figm
 # Diagrama de sequencia de UC1.5
 ![Diagrama de sequência da UC 1 5](https://github.com/danielalexis/repo_26432/assets/23124576/8aba1eff-3643-42fc-b181-d289fa8b8ecd)
 
+## Diagrama de Classes
+![Diagrama de Classe 1](https://github.com/danielalexis/repo_26432/assets/23124576/c1b300dd-4cb2-4764-a89f-93818b198441)
